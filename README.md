@@ -370,7 +370,7 @@ Business Information Systems (BIS) Student
 
 * GitHub: https://github.com/Ahmed1Atef1
 * LinkedIn: https://www.linkedin.com/in/ahmed-atef-15f234/
-* Portfolio: https://ahmed-atef-portfolio.vercel.app/
+* Portfolio: https://ahmedatef.dev
 
 ---
 
